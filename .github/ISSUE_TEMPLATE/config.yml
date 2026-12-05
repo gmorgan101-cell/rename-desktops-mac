@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Refunds, license keys and purchase help
+    url: https://renamedesktops.com/refunds/
+    about: Please email support@renamedesktops.com for anything about payment or a license key. Don't post these in a public issue.

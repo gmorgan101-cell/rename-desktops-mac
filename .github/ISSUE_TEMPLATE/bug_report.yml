@@ -1,0 +1,38 @@
+name: Bug report
+description: Something is not working in Rename Desktops
+labels: ["bug"]
+body:
+  - type: input
+    id: app_version
+    attributes:
+      label: Rename Desktops version
+      description: Shown on the download page and in the changelog. The current version is 1.0.1.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: e.g. macOS 15.1
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model and chip
+      placeholder: Apple silicon or Intel
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: markdown
+    attributes:
+      value: Please do not paste license keys or payment details here.
