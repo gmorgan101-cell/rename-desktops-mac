@@ -41,7 +41,7 @@ The app is signed with a Developer ID certificate, and Apple notarizes it.
 - One license key covers every Mac you personally use.
 - Updates to version 1 are free.
 - 30-day refunds. See the [refund terms](https://renamedesktops.com/refunds/).
-- Payment and tax are handled by Paddle, the merchant of record. The key shows on the thanks page after you pay and is also sent by email.
+- Payment and tax are handled by Stripe, the merchant of record. The key shows on the thanks page after you pay and is also sent by email.
 
 ## Requirements
 
@@ -83,7 +83,7 @@ Switch off **Open at login** in its menu, choose **Quit Rename Desktops**, then 
 
 ## Releases
 
-Release notes are on the [Releases page](../../releases) and in the [changelog](https://renamedesktops.com/changelog/). The current version is **1.0.1**. Download the app from [renamedesktops.com](https://renamedesktops.com), not from this repository.
+Release notes are on the [Releases page](../../releases) and in the [changelog](https://renamedesktops.com/changelog/). The current version is **1.0.2**. Download the app from [renamedesktops.com](https://renamedesktops.com), not from this repository.
 
 ## Support and bug reports
 
