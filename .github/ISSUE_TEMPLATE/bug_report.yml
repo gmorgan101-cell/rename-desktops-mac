@@ -6,7 +6,7 @@ body:
     id: app_version
     attributes:
       label: Rename Desktops version
-      description: Shown on the download page and in the changelog. The current version is 1.0.1.
+      description: Shown on the download page and in the changelog. The current version is 1.0.2.
     validations:
       required: true
   - type: input
