@@ -91,7 +91,7 @@ Apple does not publish how Mission Control is put together, so a big macOS updat
 
 ## Releases
 
-Release notes are on the [Releases page](../../releases) and in the [changelog](https://renamedesktops.com/changelog/). The current version is **1.0.2**. Download the app from [renamedesktops.com](https://renamedesktops.com/?from=github), not from this repository.
+Release notes are on the [Releases page](../../releases) and in the [changelog](https://renamedesktops.com/changelog/). The current version is **1.0.3**. Download the app from [renamedesktops.com](https://renamedesktops.com/?from=github), not from this repository.
 
 ## Support and bug reports
 
